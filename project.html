@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проєкт — Artem</title>
+  <meta name="description" content="Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки. Каталог проєктів.">
+  <meta name="theme-color" content="#111113">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Проєкт — Artem">
+  <meta property="og:description" content="Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки. Каталог проєктів.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fixel-display-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tenor-sans-logo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fixel-text-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip" href="#content" data-i18n="skip">Перейти до змісту</a>
+
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html" translate="no"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 12 4l9 16"/><circle cx="12" cy="18" r="2.4"/></svg><span class="logo__name">Artem</span><span class="logo__path">/release hub</span></a>
+      <nav>
+        <a href="index.html#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="index.html#how" data-i18n="nav.how">Як я працюю</a>
+        <a href="#contact" data-i18n="nav.contact">Контакти</a>
+      </nav>
+      <div class="lang" data-active="uk">
+        <span class="lang__thumb" aria-hidden="true"></span>
+        <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="button button--small" href="#contact" data-i18n="write">Написати</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="project container">
+      <a class="back" href="index.html#projects" data-i18n="back">← Усі проєкти</a>
+      <div id="project"></div>
+    </div>
+
+    <section class="block container" id="contact">
+      <div class="contact reveal">
+        <div><h2 data-i18n="contact.title">Є завдання чи запитання?</h2><p class="muted" data-i18n="contact.soon">Telegram і пошта: додати пізніше.</p></div>
+        <div>
+          <a class="button" data-contact="telegram">Telegram</a>
+          <button type="button" class="button button--quiet" data-contact="email" data-i18n="contact.mail">Пошта</button>
+          <a class="button button--quiet" href="https://github.com/idelzss" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer__top">
+      <div>
+        <a class="logo" href="index.html" translate="no"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 12 4l9 16"/><circle cx="12" cy="18" r="2.4"/></svg><span class="logo__name">Artem</span><span class="logo__path">/release hub</span></a>
+        <p class="muted" data-i18n="footer.about">Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки.</p>
+      </div>
+      <nav class="footer__col" aria-label="Footer">
+        <a href="index.html#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="index.html#how" data-i18n="nav.how">Як я працюю</a>
+        <a href="#contact" data-i18n="nav.contact">Контакти</a>
+      </nav>
+      <div class="footer__col">
+        <a href="https://github.com/idelzss" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="muted" data-contact="telegram">Telegram</a>
+        <a class="muted" data-contact="email" data-i18n="contact.mail">Пошта</a>
+      </div>
+      <a class="to-top" href="#content" aria-label="Нагору">↑</a>
+    </div>
+    <p class="wordmark reveal" aria-hidden="true" translate="no">idelzss</p>
+    <div class="container footer__bottom">
+      <span>© 2026 idelzss</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/project.js" defer></script>
+  <script src="js/orbits.js" defer></script>
+</body>
+</html>

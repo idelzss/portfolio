@@ -1,0 +1,16 @@
+# локальні налаштування та скіли
+.claude/
+.agents/
+skills-lock.json
+CLAUDE.md
+
+# чужі приклади не публікуємо
+examples/
+
+# залежності, збірка, секрети
+node_modules/
+dist/
+.env
+.env.*
+# чернетки варіантів дизайну
+preview/

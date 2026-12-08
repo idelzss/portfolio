@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artem — проєкти</title>
+  <meta name="description" content="Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки. Каталог проєктів.">
+  <meta name="theme-color" content="#111113">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Artem — проєкти">
+  <meta property="og:description" content="Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки. Каталог проєктів.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fixel-display-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tenor-sans-logo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fixel-text-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip" href="#content" data-i18n="skip">Перейти до змісту</a>
+
+  <header>
+    <div class="container">
+      <a class="logo" href="#content" translate="no"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 12 4l9 16"/><circle cx="12" cy="18" r="2.4"/></svg><span class="logo__name">Artem</span><span class="logo__path">/release hub</span></a>
+      <nav>
+        <a href="#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="#how" data-i18n="nav.how">Як я працюю</a>
+        <a href="#contact" data-i18n="nav.contact">Контакти</a>
+      </nav>
+      <div class="lang" data-active="uk">
+        <span class="lang__thumb" aria-hidden="true"></span>
+        <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="button button--small" href="#contact" data-i18n="write">Написати</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="thread" aria-hidden="true">
+      <svg><path class="thread__guide"/><g class="thread__nodes"></g></svg>
+      <div class="thread__clip"><svg><path class="thread__done"/></svg></div>
+      <canvas class="comet"></canvas>
+    </div>
+    <div class="stage">
+      <div class="stage__view">
+        <div class="silk" aria-hidden="true">
+          <canvas class="silk__back"></canvas>
+          <div class="silk__front">
+            <canvas class="silk__base"></canvas>
+            <div class="silk__beam"><div><canvas class="silk__bright"></canvas></div></div>
+          </div>
+        </div>
+        <div class="hero container">
+          <h1><span data-i18n="hero.title1">Від ідеї</span> <span data-i18n="hero.title2">до готового продукту</span></h1>
+          <p data-i18n="hero.lead">Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки. Тут зібрані мої проєкти.</p>
+          <div class="actions">
+            <a class="button" href="#projects" data-i18n="hero.catalog">Каталог проєктів</a>
+            <a class="button button--quiet" href="https://github.com/idelzss" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="window">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span translate="no">tg-lead-filter/main.py</span></div>
+          <div class="tabs" role="tablist">
+            <span class="tabs__thumb" aria-hidden="true"></span>
+            <button type="button" role="tab" aria-selected="true" data-tab="0">TG Lead Filter</button>
+            <button type="button" role="tab" aria-selected="false" data-tab="1">Carousel Bot</button>
+            <!-- сховано: <button type="button" role="tab" aria-selected="false" data-tab="2">SkillKit</button> -->
+          </div>
+          <div class="screen screen--shots" data-panel="0">
+            <a href="project.html?p=leads"><img src="assets/shots/leads-1.webp" alt="TG Lead Filter 1" width="1280" height="720" decoding="async"><span class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><span data-i18n="view">Відкрити</span></span></a>
+            <a href="project.html?p=leads"><img src="assets/shots/leads-2.webp" alt="TG Lead Filter 2" width="1280" height="720" decoding="async"><span class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><span data-i18n="view">Відкрити</span></span></a>
+          </div>
+          <div class="screen screen--shots" data-panel="1" hidden>
+            <a href="project.html?p=carousel"><img src="assets/shots/carousel-1.webp" alt="Carousel Bot 1" width="1280" height="720" loading="lazy" decoding="async"><span class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><span data-i18n="view">Відкрити</span></span></a>
+            <a href="project.html?p=carousel"><img src="assets/shots/carousel-2.webp" alt="Carousel Bot 2" width="1280" height="720" loading="lazy" decoding="async"><span class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><span data-i18n="view">Відкрити</span></span></a>
+          </div>
+          <!-- сховано: <div class="screen" data-panel="2" hidden>
+            <article class="tile"><b data-i18n="kit.one">Дизайн</b><u></u><u></u><u></u></article>
+            <article class="tile"><b data-i18n="kit.two">Розробка</b><u></u><u></u><u></u></article>
+            <article class="tile"><b data-i18n="kit.three">Запропонувати софт</b><u></u><u></u><u></u></article>
+          </div> -->
+          <p class="window__note" data-i18n="note">Умовний вигляд, тут буде скріншот</p>
+        </div>
+
+        <div class="caption">
+          <div class="caption__item" data-caption="0"><div><h2 translate="no">TG Lead Filter</h2><p class="muted" data-i18n="main.leads">Ліди з Telegram картками: схвалити або відхилити в один дотик.</p></div><a class="more" href="project.html?p=leads"><span data-i18n="more">Детальніше</span> →</a></div>
+          <div class="caption__item" data-caption="1" hidden><div><h2 translate="no">Carousel Bot</h2><p class="muted" data-i18n="main.carousel">Надсилаєш текст і отримуєш готову карусель для Instagram.</p></div><a class="more" href="project.html?p=carousel"><span data-i18n="more">Детальніше</span> →</a></div>
+          <!-- сховано: <div class="caption__item" data-caption="2" hidden><div><h2 translate="no">SkillKit</h2><p class="muted" data-i18n="main.skillkit">Бот, який підказує програми для вашої професії.</p></div><a class="more" href="project.html?p=skillkit"><span data-i18n="more">Детальніше</span> →</a></div> -->
+        </div>
+      </div>
+    </div>
+
+    <div class="container figures">
+      <ul class="stats reveal">
+        <li><b id="count-projects">2</b><span data-i18n="stat.projects">проєкти в каталозі</span></li>
+        <li><b id="count-platforms">2</b><span data-i18n="stat.platforms">платформи запуску: Telegram / Web</span></li>
+        <li><b>0</b><span data-i18n="stat.trackers">сторонніх трекерів на сайті</span></li>
+      </ul>
+    </div>
+
+    <section class="block container" id="projects" style="padding-top:140px">
+      <h2 class="title reveal" data-i18n="catalog.title">Усі проєкти</h2>
+      <div class="filters reveal">
+        <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="filter.all">Усі</span></button>
+        <button type="button" data-filter="telegram" aria-pressed="false"><span>Telegram</span></button>
+        <button type="button" data-filter="web" aria-pressed="false"><span>Web</span></button>
+        <!-- сховано: <button type="button" data-filter="api" aria-pressed="false"><span>API</span></button> -->
+      </div>
+      <div class="catalog"></div>
+      <noscript><p class="muted">Каталог потребує JavaScript. Проєкти є на <a href="https://github.com/idelzss">GitHub</a>.</p></noscript>
+    </section>
+
+    <section class="block container" id="how">
+      <div class="how">
+        <div>
+          <h2 class="title reveal" data-i18n="how.title">Як я працюю</h2>
+          <p class="intro-text" data-i18n="how.intro">Чотири речі, яких тримаюся в кожному проєкті, великому чи малому.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>Django</li><li>Flask</li><li>aiogram</li><li>Telethon</li><li>SQLAlchemy</li><li>SQLite</li><li>Docker</li><li>pytest</li><li>HTML / CSS / JS</li></ul>
+        </div>
+        <ol class="principles">
+          <li class="reveal"><div><b data-i18n="p1">Спочатку задача</b><span class="muted" data-i18n="p1.text">Спершу з'ясовую, що саме треба вирішити, а вже потім обираю інструменти.</span></div></li>
+          <li class="reveal"><div><b data-i18n="p2">Безпека з першого дня</b><span class="muted" data-i18n="p2.text">Про захист даних і доступів думаю із самого початку, а не наприкінці.</span></div></li>
+          <li class="reveal"><div><b data-i18n="p3">Нічого зайвого</b><span class="muted" data-i18n="p3.text">Пишу акуратний і чистий код, а інтерфейс роблю простим: зрозумілим без інструкцій і швидким навіть на слабкому телефоні.</span></div></li>
+          <li class="reveal"><div><b data-i18n="p4">Передача без загадок</b><span class="muted" data-i18n="p4.text">Перевіряю, що все працює, і віддаю код з інструкцією запуску.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block container" id="contact">
+      <div class="contact reveal">
+        <div><h2 data-i18n="contact.title">Є завдання чи запитання?</h2><p class="muted" data-i18n="contact.soon">Telegram і пошта: додати пізніше.</p></div>
+        <div>
+          <a class="button" data-contact="telegram">Telegram</a>
+          <button type="button" class="button button--quiet" data-contact="email" data-i18n="contact.mail">Пошта</button>
+          <a class="button button--quiet" href="https://github.com/idelzss" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer__top">
+      <div>
+        <a class="logo" href="#content" translate="no"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 12 4l9 16"/><circle cx="12" cy="18" r="2.4"/></svg><span class="logo__name">Artem</span><span class="logo__path">/release hub</span></a>
+        <p class="muted" data-i18n="footer.about">Сайти, фронтенд, бекенд, боти, AI-інтеграції, автоматизація та не тільки.</p>
+      </div>
+      <nav class="footer__col" aria-label="Footer">
+        <a href="#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="#how" data-i18n="nav.how">Як я працюю</a>
+        <a href="#contact" data-i18n="nav.contact">Контакти</a>
+      </nav>
+      <div class="footer__col">
+        <a href="https://github.com/idelzss" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="muted" data-contact="telegram">Telegram</a>
+        <a class="muted" data-contact="email" data-i18n="contact.mail">Пошта</a>
+      </div>
+      <a class="to-top" href="#content" aria-label="Нагору">↑</a>
+    </div>
+    <p class="wordmark reveal" aria-hidden="true" translate="no">idelzss</p>
+    <div class="container footer__bottom">
+      <span>© 2026 idelzss</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>
