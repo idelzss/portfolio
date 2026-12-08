@@ -3,7 +3,7 @@
   const root = document.documentElement;
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Тексти проєктів з data.js додаємо в словник під ключами виду "skillkit.subtitle"
+  // Тексти проєктів з data.js додаємо в словник під ключами виду "leads.subtitle"
   window.PROJECTS.forEach((project) => {
     ['uk', 'en'].forEach((lang, index) => {
       const dictionary = window.I18N[lang];

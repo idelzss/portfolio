@@ -1,4 +1,4 @@
-// Наповнює project.html за адресою виду ?p=skillkit
+// Наповнює project.html за адресою виду ?p=leads
 (function () {
   const projects = window.PROJECTS;
   const id = new URLSearchParams(location.search).get('p');
