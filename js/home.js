@@ -227,7 +227,8 @@
   const layers = weak ? TAIL.slice(2) : TAIL;
   let nodes = [], points = [], boxes = [];
   // на вузькому екрані комета проходить за цими плашками й підсвічує їх
-  const plates = [find('.stats'), ...cards, find('.how > div'), ...document.querySelectorAll('.principles li')];
+  const figures = document.querySelectorAll('.stats li');
+  const plates = [...figures, ...cards, find('.how > div'), ...document.querySelectorAll('.principles li')];
   if (!weak && !calm) plates.forEach((plate) => plate.insertAdjacentHTML('beforeend', '<i class="glow" aria-hidden="true"></i>'));
   let total = 0, height_ = 0, shownLength = 0, flowing = false;
 
@@ -296,7 +297,7 @@
     const way = [[w / 2, start], [w * 0.3, middleOf(find('.stats'))]];
     // біля заголовка каталогу тримаємось правіше, щоб не перекреслити його
     way.push([w * 0.8, offsetInMain(heading, 'offsetTop')], [w * 0.8, offsetInMain(filterRow, 'offsetTop') + filterRow.offsetHeight]);
-    plates.slice(1).filter((plate) => !plate.hidden).forEach((plate, index) => {
+    plates.slice(figures.length).filter((plate) => !plate.hidden).forEach((plate, index) => {
       way.push([w * (index % 2 ? 0.72 : 0.28), middleOf(plate)]);
     });
     way.push([w / 2, top(contact)]);

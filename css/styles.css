@@ -365,7 +365,8 @@ button.button { font: inherit; font-weight: 400; }
 /* Підпис біля логотипа, як шлях у терміналі */
 .logo__name { font: 400 1.1em/1 TenorLogo, system-ui, sans-serif; letter-spacing: .03em; }
 .logo__path { position: relative; top: 1.5px; margin-left: -6px; font: 400 12.5px/1 Mono, monospace; letter-spacing: 0; color: #77746e; white-space: nowrap; }
-@media (max-width: 860px) { header .logo__path { display: none; } }
+/* на вузькій шапці підпис стоїть дрібно під ім'ям */
+@media (max-width: 860px) { header .logo { position: relative; } header .logo .logo__path { position: absolute; top: calc(100% + 2px); left: 24px; margin: 0; font-size: 10px; } }
 @media (max-width: 620px) { .logo .logo__path { margin-left: -2px; } }
 
 /* Вузький екран: комета йде за плашками й підсвічує їх; самі плашки непрозорі */
@@ -450,4 +451,17 @@ button.button { font: inherit; font-weight: 400; }
   .principles li:last-child > div::after { content: ""; position: absolute; bottom: -1px; left: 0; width: 100%; height: 1px; background: linear-gradient(90deg, var(--accent), transparent 60%); transform-origin: 0 50%; transition: transform 1.1s var(--out) .2s; }
   .js .principles li.reveal:last-child > div::after { transform: scaleX(0); }
   .js .principles li.reveal.in:last-child > div::after { transform: scaleX(1); }
+}
+
+/* Телефон: три цифри — окремі картки */
+@media (max-width: 860px) {
+  .stats { gap: 10px; overflow: visible; border: 0; border-radius: 0; background: none; }
+  .stats li, .stats li:first-child { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--panel); transition: border-color .5s, box-shadow .5s; }
+}
+
+/* Телефон: вікно рахуємо від видимої висоти (з адресним рядком), щоб підпис під ним не обрізався */
+@supports (height: 100svh) {
+  @media (max-width: 860px) {
+    .stage__view { --win-h: max(200px, min(440px, 100svh - 300px)); --win-top: max(84px, (100svh + 72px - var(--win-h) - 180px) / 2); }
+  }
 }
